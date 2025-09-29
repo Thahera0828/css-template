@@ -1,0 +1,34 @@
+.container{
+   /*width: 1400px;*/
+     /*height: 700px;*/
+     /*border: 2px solid red;*/
+     padding: 200px;
+}
+.child-1{
+    display: inline-block;
+   width: 500px;
+ /* height: 600px;*/
+   /*border: 2px solid black; */
+}
+.child-2{
+    display: inline-block;
+   width: 500px;
+   /*height: 600px;*/
+  /* border: 2px solid black;*/
+   padding-top: 20px; 
+}
+.child-3{
+    display: inline-block;
+   width: 500px;
+  /* height: 600px;*/
+   /*border: 2px solid black;*/ 
+}
+.child-4{
+    display: inline-block;
+   width: 500px;
+  /* height: 600px;*/
+   /*border: 2px solid black; */
+}
+.img{
+    width: 100%;
+}
